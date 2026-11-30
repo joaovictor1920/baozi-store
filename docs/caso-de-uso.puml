@@ -1,0 +1,36 @@
+@startuml
+left to right direction
+actor "Usuário da API" as Usuario
+rectangle "Baozi Store - API REST" {
+  usecase "Cadastrar cliente" as UC1
+  usecase "Consultar cliente por ID" as UC2
+  usecase "Listar clientes" as UC3
+  usecase "Atualizar cliente" as UC4
+  usecase "Excluir cliente" as UC5
+  usecase "Cadastrar produto" as UC6
+  usecase "Consultar produto por ID" as UC7
+  usecase "Listar produtos" as UC8
+  usecase "Atualizar produto" as UC9
+  usecase "Excluir produto" as UC10
+  usecase "Registrar pedido" as UC11
+  usecase "Consultar pedido por ID" as UC12
+  usecase "Listar pedidos" as UC13
+  usecase "Atualizar pedido" as UC14
+  usecase "Excluir pedido" as UC15
+}
+Usuario --> UC1
+Usuario --> UC2
+Usuario --> UC3
+Usuario --> UC4
+Usuario --> UC5
+Usuario --> UC6
+Usuario --> UC7
+Usuario --> UC8
+Usuario --> UC9
+Usuario --> UC10
+Usuario --> UC11
+Usuario --> UC12
+Usuario --> UC13
+Usuario --> UC14
+Usuario --> UC15
+@enduml

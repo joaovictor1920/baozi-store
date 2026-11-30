@@ -1,0 +1,11 @@
+BAOZI STORE — PACOTE INICIAL DO PROJETO
+
+1) Projeto Java 17 + Spring Boot 3.5.9 + MySQL.
+2) Abra a pasta no IntelliJ IDEA ou Eclipse quando houver um ambiente Java disponível.
+3) Ajuste a senha do MySQL em src/main/resources/application.properties.
+4) Execute docs/banco.sql no MySQL Workbench.
+5) Importe postman/Baozi-Store.postman_collection.json no Postman.
+6) RU_A_PREENCHER: substitua pelo RU verdadeiro.
+7) O PDF em docs é um MODELO; os prints do Postman e o link GitHub devem ser reais.
+
+Importante: o pacote contém código-fonte e coleção de testes, mas a execução ainda precisa ser feita em um ambiente Java 17 + MySQL. Nenhum print de teste foi fabricado.
